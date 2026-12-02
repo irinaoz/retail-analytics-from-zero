@@ -1,0 +1,230 @@
+{
+  "notebooks_checked": 36,
+  "notebooks_executed": 36,
+  "skipped": [],
+  "errors": [],
+  "exercise_count": 54,
+  "passed_exercises": 54,
+  "local_git_cycle": "passed",
+  "local_conflict_example": "passed",
+  "notebooks": [
+    {
+      "notebook": "notebooks/01-first-notebook.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "21580140a0f2f18e43210432c0ce09312d30fbe4421cc941afb778a21181b5ab"
+    },
+    {
+      "notebook": "notebooks/02-sql.ipynb",
+      "executed_code_cells": 9,
+      "passed_exercises": null,
+      "code_sha256": "7002042c57f979e0f9cb4766d463db16fcb6a7634a45da1fdb8b07e2da37ed33"
+    },
+    {
+      "notebook": "notebooks/03-spark-sql.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "76b981a767f941390380646298bb8a92009da585679ae55e2eda504faadbdda3"
+    },
+    {
+      "notebook": "notebooks/04-first-report.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "19fb2645cc76f9157a56272df28d02fb7586159bfdb7fd435ace21cf07f7b70c"
+    },
+    {
+      "notebook": "notebooks/05-environment.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": null,
+      "code_sha256": "5de64935b2770bca4083f053603a99d2dd449e2a7b0b45b6aadb5d2dd633a00b"
+    },
+    {
+      "notebook": "notebooks/06-python-basics.ipynb",
+      "executed_code_cells": 9,
+      "passed_exercises": null,
+      "code_sha256": "e01d69abd78909b76668cb166879c57e326e4f3d4bf765fea053ce6a7e96cdac"
+    },
+    {
+      "notebook": "notebooks/07-errors.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "786ab90f41217ba705e5182dbe24d19e3fa690b8d5752407a365522ce58e6df2"
+    },
+    {
+      "notebook": "notebooks/08-pandas-cleaning.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "40a3ee59aeb2e72c09dcaaa6e5aff6f916fe48b851ca0e1cb331227c6e6d0292"
+    },
+    {
+      "notebook": "notebooks/09-pandas-analysis.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "d82bce6e759ad9c1cadbbb2108417b5c5303604c54782eb600186106a455f2f7"
+    },
+    {
+      "notebook": "notebooks/10-charts.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": null,
+      "code_sha256": "59b171e3688964f1378418fa8dc1a831ace2d68d00d15b30ffd8bc6f8e074cdb"
+    },
+    {
+      "notebook": "notebooks/11-sql-next.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "f42a805cbdb3db24692467b4e7091505cd2a93e3a3a9c7706a69f378f8b614ed"
+    },
+    {
+      "notebook": "notebooks/12-spark-dataframes.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "c7ad128aae0b243602a33100e7923016b03370155fcc763243507c711d037e9e"
+    },
+    {
+      "notebook": "notebooks/13-spark-execution.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "8032a5eeca55a02b365e3706254c7333443ae035f86dfb526736442f94e43dda"
+    },
+    {
+      "notebook": "notebooks/14-git-vscode.ipynb",
+      "executed_code_cells": 6,
+      "passed_exercises": null,
+      "code_sha256": "f17dc82034504b7c79dd9b842bbcaa32a76e6a61f3b19cec1fc9932acf542dc1"
+    },
+    {
+      "notebook": "notebooks/15-forecast-review.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": null,
+      "code_sha256": "956225a8124f247367adc0caddf8920c7cc473f466cfbbca09e946af17b1356e"
+    },
+    {
+      "notebook": "notebooks/16-forecast-baselines.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": null,
+      "code_sha256": "dbba48dbedca9aeebb42892369a5caa4f8c9f5bd8ce8393027c384787b1617f4"
+    },
+    {
+      "notebook": "notebooks/17-forecast-model.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": null,
+      "code_sha256": "4d4deaf9f901d8ffdbb9eac48afa45d145a5f95982ff97d10c0c2df881f0294f"
+    },
+    {
+      "notebook": "notebooks/18-final-project.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": null,
+      "code_sha256": "3b9084433adbad088126c2162e3581829c24c1d6d736afb4478975b3b44a6205"
+    },
+    {
+      "notebook": "solutions/01-first-notebook.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "fd0acf884c47ba4a0ff290447d7e3a25815a43c985415f6f6e6b78e1020a14ae"
+    },
+    {
+      "notebook": "solutions/02-sql.ipynb",
+      "executed_code_cells": 9,
+      "passed_exercises": 3,
+      "code_sha256": "a8720bd9b5f584b1a4ff20317f9c1fc3c3262656aa4643855e5f5ab2e1958cc3"
+    },
+    {
+      "notebook": "solutions/03-spark-sql.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "b6aae94382d15498ebb33e361d95022095f79f43924635e4df685779c8edcd0d"
+    },
+    {
+      "notebook": "solutions/04-first-report.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "fe00398b0bcf8502234fb64872d8026da7275d556111d213f9e2b396e99f3040"
+    },
+    {
+      "notebook": "solutions/05-environment.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": 3,
+      "code_sha256": "c77260d1b4a658e82f80d2627e6c1a30da379ad3ecd473e31d94d6deb1bc1ee3"
+    },
+    {
+      "notebook": "solutions/06-python-basics.ipynb",
+      "executed_code_cells": 9,
+      "passed_exercises": 3,
+      "code_sha256": "8c5acb00d9f60ae27efc5b1881588daba071255b8de9178ed6957206c85ea8c1"
+    },
+    {
+      "notebook": "solutions/07-errors.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "58eda5c79dd69ab74f0e9184fffef4b5dc6380945362bcd9dc929af88b46189f"
+    },
+    {
+      "notebook": "solutions/08-pandas-cleaning.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "7bd4abb61494d727a5ce0d29bcee524c1a6bec75796712de485c741d95bd1afa"
+    },
+    {
+      "notebook": "solutions/09-pandas-analysis.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "a6c313c1ca23a633ae08a2ab65e85b7c2701eee6193fef1f5634554224c44128"
+    },
+    {
+      "notebook": "solutions/10-charts.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": 3,
+      "code_sha256": "bb75bb022b93426ec40400ff09581b945d2fe2b771db169548b7288e0222baae"
+    },
+    {
+      "notebook": "solutions/11-sql-next.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "69b839e5c7494ca93ea081eaf84d3a85ee95462a31fc4d4d93ee08b231ff31ee"
+    },
+    {
+      "notebook": "solutions/12-spark-dataframes.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "ef082e0aa5c5a3f5458300bc9f8a29c13add0709c4b41bfa8b0786fa5133129c"
+    },
+    {
+      "notebook": "solutions/13-spark-execution.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "fd0eaf7ceabeb460ec0e84db97083f089afa33b25040d33f38730b233b8a9089"
+    },
+    {
+      "notebook": "solutions/14-git-vscode.ipynb",
+      "executed_code_cells": 6,
+      "passed_exercises": 3,
+      "code_sha256": "e15fa3302b5b6ddfc16b4c85ac797b49f187bae31eb0915ce09e9152098e28a1"
+    },
+    {
+      "notebook": "solutions/15-forecast-review.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": 3,
+      "code_sha256": "76c504314512c94572f4a854abf22ec463df27cbf535580ea58bd3ff1151a3c4"
+    },
+    {
+      "notebook": "solutions/16-forecast-baselines.ipynb",
+      "executed_code_cells": 8,
+      "passed_exercises": 3,
+      "code_sha256": "ee3a654da44b6ae6f5fcc82c4bedd1ba40accf4e16d2d519dc4fbac81e7981dd"
+    },
+    {
+      "notebook": "solutions/17-forecast-model.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": 3,
+      "code_sha256": "df0f61522836cffe68864ca53989e5814646e12bc93785472cf713d47a941c54"
+    },
+    {
+      "notebook": "solutions/18-final-project.ipynb",
+      "executed_code_cells": 7,
+      "passed_exercises": 3,
+      "code_sha256": "790b86a461abcfe8988c248117f88deacfc070fead8c21b00b55b49b0a076282"
+    }
+  ],
+  "platform": "Windows, Python 3.12.14, Java 17, PySpark 3.5.7",
+  "github_actions": "workflow provided; not run on GitHub yet"
+}

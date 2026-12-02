@@ -89,6 +89,7 @@ rfc3987-syntax==1.1.0
 rpds-py==2026.9.1
 scipy==1.14.1
 Send2Trash==2.2.0
+setuptools==80.9.0
 six==1.17.0
 soupsieve==4.1.4
 stack-data==0.6.3

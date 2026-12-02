@@ -1,0 +1,9 @@
+date,store_id,product_id,units,price
+2026-10-01,north,milk,10,80
+2026-10-01,north,bread,5,50
+2026-10-01,south,milk,8,80
+2026-10-01,south,bread,0,50
+2026-10-02,north,milk,12,80
+2026-10-02,north,bread,6,50
+2026-10-02,south,milk,9,80
+2026-10-02,south,bread,4,50

@@ -1,0 +1,9 @@
+date,store_id,product_id,forecast_units,issued_at
+2026-10-01,north,milk,12,2026-09-30
+2026-10-01,north,bread,4,2026-09-30
+2026-10-01,south,milk,10,2026-09-30
+2026-10-01,south,bread,1,2026-09-30
+2026-10-02,north,milk,14,2026-09-30
+2026-10-02,north,bread,5,2026-09-30
+2026-10-02,south,milk,11,2026-09-30
+2026-10-02,south,bread,3,2026-09-30

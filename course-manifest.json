@@ -1,0 +1,133 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "file": "01-first-notebook",
+      "title": "День 1: открываем ноутбук и знакомимся с Python",
+      "minutes": "100 минут + 10 минут проверки + 10 минут перерывов",
+      "spark": false
+    },
+    {
+      "id": 2,
+      "file": "02-sql",
+      "title": "День 2: вспоминаем SQL на маленьких таблицах",
+      "minutes": "55 минут + повторение и проверка по расписанию",
+      "spark": false
+    },
+    {
+      "id": 3,
+      "file": "03-spark-sql",
+      "title": "День 2: тот же SQL в настоящем PySpark",
+      "minutes": "35 минут",
+      "spark": true
+    },
+    {
+      "id": 4,
+      "file": "04-first-report",
+      "title": "День 3: проверяем данные и сохраняем первый отчёт",
+      "minutes": "75 минут практики + 25 минут Git + перерывы и повторение",
+      "spark": false
+    },
+    {
+      "id": 5,
+      "file": "05-environment",
+      "title": "Окружение: где живут Python, библиотеки и файлы",
+      "minutes": "2 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 6,
+      "file": "06-python-basics",
+      "title": "Python: условия, списки, циклы и функции",
+      "minutes": "5–6 занятий по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 7,
+      "file": "07-errors",
+      "title": "Ошибки: спокойно находим причину",
+      "minutes": "2–3 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 8,
+      "file": "08-pandas-cleaning",
+      "title": "pandas: даты, пропуски и очистка",
+      "minutes": "3 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 9,
+      "file": "09-pandas-analysis",
+      "title": "pandas: группировки, соединения и Excel",
+      "minutes": "3 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 10,
+      "file": "10-charts",
+      "title": "Понятные графики продаж и прогнозов",
+      "minutes": "2 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 11,
+      "file": "11-sql-next",
+      "title": "SQL: условия, CTE и оконные функции",
+      "minutes": "4–5 занятий по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 12,
+      "file": "12-spark-dataframes",
+      "title": "PySpark: работа через методы DataFrame",
+      "minutes": "3–4 занятия по 30–45 минут",
+      "spark": true
+    },
+    {
+      "id": 13,
+      "file": "13-spark-execution",
+      "title": "Spark: когда выполняются вычисления и куда уходят данные",
+      "minutes": "2–3 занятия по 30–45 минут",
+      "spark": true
+    },
+    {
+      "id": 14,
+      "file": "14-git-vscode",
+      "title": "Git, GitHub и VS Code: уверенная работа с проектом",
+      "minutes": "3–4 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 15,
+      "file": "15-forecast-review",
+      "title": "Готовые прогнозы: сравнение и ручные корректировки",
+      "minutes": "3 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 16,
+      "file": "16-forecast-baselines",
+      "title": "Прогнозирование: простые ориентиры и честная проверка",
+      "minutes": "3–4 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 17,
+      "file": "17-forecast-model",
+      "title": "Первая модель: экспоненциальное сглаживание",
+      "minutes": "2–3 занятия по 30–45 минут",
+      "spark": false
+    },
+    {
+      "id": 18,
+      "file": "18-final-project",
+      "title": "Итоговый проект: отчёт по продажам и прогнозам",
+      "minutes": "3–5 занятий по 30–45 минут",
+      "spark": false
+    }
+  ],
+  "exercise_count": 54,
+  "language": "ru",
+  "data": "synthetic"
+}

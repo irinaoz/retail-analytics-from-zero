@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+results/*
+!results/README.md
+.qa/
+.jupyter/
+.env
+*.log
